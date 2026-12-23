@@ -201,7 +201,7 @@
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             Name = "FormMein";
-            Text = "Form1";
+            Text = "Спринт 6 | Таск 2 | Вариант 18 | Коневка А С";
             Load += FormMein_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridView_KAS).EndInit();
             groupBox1.ResumeLayout(false);

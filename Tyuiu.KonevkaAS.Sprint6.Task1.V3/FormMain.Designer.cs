@@ -171,7 +171,7 @@ namespace Tyuiu.KonevkaAS.Sprint6.Task1.V3
             Controls.Add(DataEntry_KAS);
             Controls.Add(condition_KAS);
             Name = "FormMain_KAS";
-            Text = "Form1";
+            Text = "Спринт 6 | Таск 1 | Вариант 3 | Коневка А С";
             condition_KAS.ResumeLayout(false);
             condition_KAS.PerformLayout();
             DataEntry_KAS.ResumeLayout(false);
