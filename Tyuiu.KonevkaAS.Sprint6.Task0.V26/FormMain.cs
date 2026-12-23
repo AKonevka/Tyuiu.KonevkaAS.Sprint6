@@ -67,5 +67,10 @@ namespace Tyuiu.KonevkaAS.Sprint6.Task0.V26
             }
 
         }
+
+        private void Button_KAS_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Таск 0 выполнил студет группы ПИНб-26-1 Коневка Алексей Станиславович");
+        }
     }
 }

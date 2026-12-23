@@ -104,12 +104,14 @@
             // 
             // Button_KAS
             // 
+            Button_KAS.FlatStyle = FlatStyle.Flat;
             Button_KAS.Location = new Point(586, 376);
             Button_KAS.Name = "Button_KAS";
             Button_KAS.Size = new Size(31, 29);
             Button_KAS.TabIndex = 6;
             Button_KAS.Text = "?";
             Button_KAS.UseVisualStyleBackColor = true;
+            Button_KAS.Click += Button_KAS_Click;
             // 
             // TesktextBoxVarX_KAS
             // 
@@ -142,7 +144,10 @@
             Controls.Add(Exercise_KAS);
             Controls.Add(execute_KAS);
             Controls.Add(Task_KAS);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
             Name = "FormMain";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Спринт 6 | Таск 0 | Вариант 26 | Коневка А С";
             Load += FormMain_Load;
             ((System.ComponentModel.ISupportInitialize)Task_KAS).EndInit();
