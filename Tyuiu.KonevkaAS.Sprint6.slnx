@@ -29,4 +29,5 @@
     <Project Path="Tyuiu.KonevkaAS.Sprint6.Task5.V15.Lib/Tyuiu.KonevkaAS.Sprint6.Task5.V15.Lib.csproj" Id="fa873c8f-12b2-4515-a5f9-3c859eb0fc79" />
     <Project Path="Tyuiu.KonevkaAS.Sprint6.Task5.V15.Test/Tyuiu.KonevkaAS.Sprint6.Task5.V15.Test.csproj" Id="1c5d8143-6d97-4833-84d8-4c2b41f66daa" />
   </Folder>
+  <Folder Name="/Task6/" />
 </Solution>
