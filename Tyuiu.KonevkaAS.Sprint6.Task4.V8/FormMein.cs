@@ -13,7 +13,7 @@ namespace Tyuiu.KonevkaAS.Sprint6.Task4.V8
 
         private void Reference_KAS_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Таск 3 выполнил студент группы ПИНб-26-1 Коневка Алексей Станиславович", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("Таск 4 выполнил студент группы ПИНб-26-1 Коневка Алексей Станиславович", "Сообщение", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void Execution_Click(object sender, EventArgs e)
