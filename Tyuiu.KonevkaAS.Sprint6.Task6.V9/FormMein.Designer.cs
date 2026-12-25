@@ -78,7 +78,7 @@
             Save_KAS.Name = "Save_KAS";
             Save_KAS.Size = new Size(94, 68);
             Save_KAS.TabIndex = 2;
-            Save_KAS.Text = "button3";
+            Save_KAS.Text = "Преобразовать";
             Save_KAS.UseVisualStyleBackColor = true;
             Save_KAS.Click += Save_KAS_Click;
             // 
@@ -89,7 +89,7 @@
             openFile_KAS.Name = "openFile_KAS";
             openFile_KAS.Size = new Size(101, 68);
             openFile_KAS.TabIndex = 1;
-            openFile_KAS.Text = "button2";
+            openFile_KAS.Text = "Открыть";
             toolTip.SetToolTip(openFile_KAS, "Открыть файл\r\nВыберите нужный файл для отбработки\r\n");
             openFile_KAS.UseVisualStyleBackColor = true;
             openFile_KAS.Click += openFile_KAS_Click;
@@ -97,11 +97,11 @@
             // Reference_KAS
             // 
             Reference_KAS.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            Reference_KAS.Location = new Point(776, 12);
+            Reference_KAS.Location = new Point(758, 12);
             Reference_KAS.Name = "Reference_KAS";
-            Reference_KAS.Size = new Size(94, 68);
+            Reference_KAS.Size = new Size(112, 68);
             Reference_KAS.TabIndex = 0;
-            Reference_KAS.Text = "button1";
+            Reference_KAS.Text = "Информация";
             toolTip.SetToolTip(Reference_KAS, "Сведения о программе");
             Reference_KAS.UseVisualStyleBackColor = true;
             Reference_KAS.Click += Reference_KAS_Click;
@@ -197,7 +197,8 @@
             Controls.Add(panel1);
             MinimumSize = new Size(900, 560);
             Name = "FormMein";
-            Text = "Form1";
+            Text = "Спринт 6 | Таск 6 | Вариант 9 | Коневка А С";
+            TopMost = true;
             panel1.ResumeLayout(false);
             panel2.ResumeLayout(false);
             groupBox2.ResumeLayout(false);
